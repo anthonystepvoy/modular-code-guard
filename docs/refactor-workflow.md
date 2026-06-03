@@ -47,13 +47,23 @@ Start with low-risk code:
 
 This order reduces the chance of changing runtime behavior while moving code.
 
-## 4. Preserve behavior
+## 4. Rewire imports and paths
+
+Moving code is the most common source of accidental breakage, even when the logic is untouched. After each extracted file:
+
+- Update every importer of a moved symbol; leave no file pointing at the old location.
+- Fix relative paths that change with folder depth. Moving a file one level deeper turns `../../assets` into `../../../assets`; asset and module `require()`/`import` paths break silently.
+- Re-export through a barrel (`index.ts`) so existing call sites keep their import path instead of editing many callers.
+- Watch for circular imports. Put a helper shared by the original file and a new sibling in a leaf module that imports neither back.
+- Run typecheck and lint after each file, not only at the end, so a broken import surfaces immediately.
+
+## 5. Preserve behavior
 
 Keep names, props, return values, and public APIs stable unless the task explicitly asks for behavior changes.
 
 Avoid combining a structural refactor with a product change. If a bug fix is needed, make it clear where behavior changed and why.
 
-## 5. Validate after meaningful steps
+## 6. Validate after meaningful steps
 
 Run what the project provides:
 
@@ -65,13 +75,13 @@ Run what the project provides:
 
 If validation is unavailable or fails for unrelated reasons, summarize that clearly.
 
-## 6. Keep the original file working
+## 7. Keep the original file working
 
 The original large file should become a thin composition layer over time. It may still import the extracted pieces, pass data, and coordinate the page or screen.
 
 Avoid moving everything at once when the file is high-risk.
 
-## 7. Summarize the refactor
+## 8. Summarize the refactor
 
 At the end, report:
 

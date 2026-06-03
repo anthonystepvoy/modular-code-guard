@@ -102,6 +102,17 @@ When refactoring files over 800 lines:
 * Avoid changing behavior while moving code.
 * Summarize what moved and why.
 
+## Safe file-move mechanics
+
+Moving code is where structural refactors usually break at runtime even when the logic is untouched. After each extraction:
+
+* Update every import of a moved symbol. Do not leave a file importing from the old location.
+* Fix relative paths that change with folder depth. Moving a file one level deeper turns `../../assets` into `../../../assets`; `require()` and `import` of assets and modules break silently otherwise.
+* Re-export moved pieces through a barrel (`index.ts`) so existing call sites keep their import path instead of editing many callers.
+* Avoid circular imports. A helper used by both the original file and a new sibling belongs in a leaf module that imports neither back.
+* Run typecheck and lint after each file you extract, not only at the end. A broken import surfaces immediately and stays cheap to fix.
+* Keep each step a pure move: no logic edits mixed into the same change, so the diff stays reviewable.
+
 ## Recommended frontend organization
 
 Do not force this structure, but recommend it when no clear structure exists:
