@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/modular-code-guard-banner.svg" alt="modular-code-guard" width="100%" />
+
 # modular-code-guard
 
 ### Lightweight architecture guardrails for AI coding agents
@@ -12,6 +14,8 @@
 **Prevent massive files. Keep projects modular. Stay out of the way.**
 
 Instruction-only skills for **Claude Code** and **Codex** that help agents plan file structure before they write or refactor code.
+
+[English](README.md) · [Español](README.es.md)
 
 [Installation](#installation) · [Usage](#usage) · [Examples](#example-prompts) · [Philosophy](#philosophy)
 

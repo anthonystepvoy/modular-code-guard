@@ -1,0 +1,36 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">modular-code-guard</title>
+  <desc id="desc">Retro terminal style banner for modular-code-guard</desc>
+  <rect width="1200" height="320" rx="22" fill="#0A0F16"/>
+  <rect x="26" y="24" width="1148" height="272" rx="18" fill="#0D141E" stroke="#263241" stroke-width="2"/>
+  <path d="M26 78H1174" stroke="#263241" stroke-width="2"/>
+  <circle cx="58" cy="51" r="8" fill="#FF5F57"/>
+  <circle cx="86" cy="51" r="8" fill="#FFBD2E"/>
+  <circle cx="114" cy="51" r="8" fill="#28C840"/>
+  <g opacity="0.16">
+    <path d="M60 120H1140" stroke="#7DD3FC" stroke-width="1"/>
+    <path d="M60 164H1140" stroke="#7DD3FC" stroke-width="1"/>
+    <path d="M60 208H1140" stroke="#7DD3FC" stroke-width="1"/>
+    <path d="M60 252H1140" stroke="#7DD3FC" stroke-width="1"/>
+    <path d="M140 96V270" stroke="#7DD3FC" stroke-width="1"/>
+    <path d="M300 96V270" stroke="#7DD3FC" stroke-width="1"/>
+    <path d="M460 96V270" stroke="#7DD3FC" stroke-width="1"/>
+    <path d="M620 96V270" stroke="#7DD3FC" stroke-width="1"/>
+    <path d="M780 96V270" stroke="#7DD3FC" stroke-width="1"/>
+    <path d="M940 96V270" stroke="#7DD3FC" stroke-width="1"/>
+    <path d="M1100 96V270" stroke="#7DD3FC" stroke-width="1"/>
+  </g>
+  <g opacity="0.9">
+    <rect x="72" y="99" width="190" height="10" fill="#22D3EE"/>
+    <rect x="941" y="258" width="156" height="10" fill="#A78BFA"/>
+    <rect x="1017" y="99" width="96" height="10" fill="#34D399"/>
+    <rect x="74" y="258" width="104" height="10" fill="#F97316"/>
+  </g>
+  <text x="600" y="169" text-anchor="middle" font-family="Courier New, Consolas, monospace" font-size="74" font-weight="900" letter-spacing="2" fill="#111827" stroke="#22D3EE" stroke-width="7">MODULAR CODE</text>
+  <text x="600" y="169" text-anchor="middle" font-family="Courier New, Consolas, monospace" font-size="74" font-weight="900" letter-spacing="2" fill="#E5F7FF">MODULAR CODE</text>
+  <text x="600" y="239" text-anchor="middle" font-family="Courier New, Consolas, monospace" font-size="74" font-weight="900" letter-spacing="2" fill="#111827" stroke="#A78BFA" stroke-width="7">GUARD</text>
+  <text x="600" y="239" text-anchor="middle" font-family="Courier New, Consolas, monospace" font-size="74" font-weight="900" letter-spacing="2" fill="#F8FAFC">GUARD</text>
+  <text x="600" y="54" text-anchor="middle" font-family="Courier New, Consolas, monospace" font-size="20" font-weight="700" letter-spacing="4" fill="#94A3B8">LIGHTWEIGHT ARCHITECTURE GUARDRAILS FOR AI CODING AGENTS</text>
+  <rect x="371" y="273" width="458" height="24" rx="12" fill="#101923" stroke="#263241"/>
+  <text x="600" y="291" text-anchor="middle" font-family="Courier New, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#CBD5E1">CLAUDE CODE + CODEX SKILL</text>
+</svg>
